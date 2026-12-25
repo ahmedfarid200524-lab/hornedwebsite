@@ -13,3 +13,10 @@
 .hs-live{width:180px;padding:8px;display:flex;flex-direction:column;gap:8px;text-align:center}
 .hs-live video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;transform:scaleX(-1)}
 @media (max-width:760px){.hs-live{width:128px}}
+/* No scrollbar or side progress line; wheel, touch and keys still scroll. */
+html{scrollbar-width:none}
+::-webkit-scrollbar{display:none}
+.progress{display:none}
+.hs-cursor{position:fixed;width:34px;height:34px;margin:-17px 0 0 -17px;border:2px solid var(--ember2);border-radius:50%;pointer-events:none;transition:transform .15s,background .15s}
+.hs-cursor[data-grip="move"]{transform:scale(.6);background:var(--ember)}
+.hs-cursor[data-grip="rotate"]{border-style:dashed;background:#ff6a2b55}
