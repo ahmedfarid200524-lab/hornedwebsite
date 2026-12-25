@@ -1,0 +1,15 @@
+#hs{position:fixed;right:16px;bottom:16px;z-index:50;font-size:13px;color:var(--fg);max-width:calc(100vw - 32px)}
+#hs [hidden]{display:none}
+#loader:not(.done)~#hs{display:none}
+.hs-ask,.hs-live{background:#141216ee;border:1px solid #ffffff1f;border-radius:16px}
+.hs-ask{width:300px;max-width:100%;padding:18px}
+.hs-ask h3{font:400 26px 'Bebas Neue',sans-serif;letter-spacing:.04em;margin-bottom:6px}
+.hs-ask p{color:#bdb6ad;line-height:1.6;margin-bottom:12px}
+.hs-ask .hs-error{color:var(--ember2)}
+.hs-error:empty{display:none}
+.hs-ask div{display:flex;gap:8px}
+#hs button{font:500 13px Inter,system-ui,sans-serif;cursor:pointer;border-radius:999px;padding:10px 16px;border:1px solid #ffffff2e;background:#141216ee;color:var(--fg)}
+#hs .hs-yes{background:var(--ember);border-color:var(--ember);color:#0b0a0d}
+.hs-live{width:180px;padding:8px;display:flex;flex-direction:column;gap:8px;text-align:center}
+.hs-live video{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;transform:scaleX(-1)}
+@media (max-width:760px){.hs-live{width:128px}}
